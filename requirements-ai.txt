@@ -1,0 +1,7 @@
+# Install only when implementing AI features.
+# Pin and validate versions before production use.
+openai>=1.40
+sentence-transformers>=3.0
+qdrant-client>=1.10
+langchain>=0.2
+langgraph>=0.2
